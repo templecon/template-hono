@@ -37,7 +37,7 @@ const testConfig: Config["test"] = {
     coverage: {
         enabled: true,
         include: ["src/**/*.ts"],
-        provider: "istanbul",
+        provider: "v8",
         reportOnFailure: true,
         reporter: ["text", "json-summary", "html"],
     },
@@ -72,7 +72,13 @@ const buildConfig: Config["build"] = {
 export default defineConfig(() => {
     const cloudflarePlugin = isVitest
         ? cloudflareTest({
-              wrangler: { configPath: "./wrangler.jsonc" },
+              config: true,
+              // Vitest 5 loads `node:inspector` (guarded by try/catch) inside the worker.
+              // Enable the stub so workerd does not log a missing-module warning.
+              // Test-only: the deployed Worker config is unchanged.
+              miniflare: {
+                  compatibilityFlags: ["enable_nodejs_inspector_module"],
+              },
           })
         : cloudflare();
     return {

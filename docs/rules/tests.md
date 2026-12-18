@@ -45,7 +45,7 @@ describe("User List", () => {
 > [!WARNING]
 > This is only available if...
 >
-> - `wrangler.jsonc` or `wrangler.toml` is existing
+> - `cloudflare.config.ts` is existing
 > - and `@cloudflare/vitest-plugin` dependency is installed.
 > - There's additional integration, such as Workers KV, Durable Objects, or R2,
 > - and gonna test those features.

@@ -2,7 +2,11 @@
     "compilerOptions": {
         "tsBuildInfoFile": "./node_modules/.cache/test.tsbuildinfo",
         "lib": ["ESNext", "DOM", "DOM.Iterable"],
-        "types": ["vite/client", "@cloudflare/vitest-plugin/types"]
+        "types": [
+            "vite/client",
+            "@cloudflare/vitest-plugin/types",
+            "./.cloudflare/types"
+        ]
     },
     "include": ["tests/**/*.ts"],
     "references": [

@@ -1,6 +1,6 @@
 /**
  * Environment variables, injected in runtime.
- * It can be secret(injected in dashboard or separate file) or variables(wrangler.jsonc).
+ * It can be secret(injected in dashboard or separate file) or variables(cloudflare.config.ts).
  */
 export type Env = {
     /**

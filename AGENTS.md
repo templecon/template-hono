@@ -13,7 +13,7 @@ This is a **Hono backend server template** for Cloudflare Workers. It provides a
 ## Development Commands
 
 ```bash
-# Start development server (wrangler)
+# Start development server (Vite with the Cloudflare plugin)
 pnpm dev
 
 # Build for production (Cloudflare Workers)
@@ -34,7 +34,7 @@ pnpm test
 When you copy or generate a new project from this template:
 
 1. Replace the template identity in `package.json` with your project name, repository URL, author, and license.
-2. Review `wrangler.jsonc` and set the Cloudflare Worker name, compatibility options, and environment bindings for the new project.
+2. Review `cloudflare.config.ts` and set the Cloudflare Worker name, compatibility date, and bindings for the new project.
 3. Update `README.md` and `AGENTS.md` so the first screen describes the new app instead of the template.
 4. Review `src/utils/cors.ts` and adjust CORS settings if needed. The current setup allows as much as possible.
 
@@ -43,6 +43,8 @@ Immediately after creating a project from this template, upgrade all dependencie
 ```bash
 pnpm up --latest
 ```
+
+`pnpm up --latest` skips the packages under `update.ignoreDeps` in `pnpm-workspace.yaml`; the comment next to each says why it is held and what unblocks it.
 
 Run the project's format, lint, test, and build checks after the upgrade and resolve every resulting error before continuing development.
 
@@ -60,5 +62,5 @@ This project uses pnpm.
 
 ## Cloudflare Workers
 
-This template uses `wrangler` for Cloudflare Workers development and deployment.
-Configuration is in `wrangler.jsonc`.
+This template uses the `cf` CLI and the Cloudflare Vite plugin for Workers development and deployment.
+Configuration is in `cloudflare.config.ts`. Binding and runtime types are generated into `.cloudflare/types`.
