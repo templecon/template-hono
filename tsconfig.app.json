@@ -3,6 +3,6 @@
         "tsBuildInfoFile": "./node_modules/.cache/app.tsbuildinfo",
         "lib": ["ESNext", "DOM", "DOM.Iterable"]
     },
-    "include": ["src/**/*.ts", "src/*.ts"],
+    "include": ["src/**/*.ts", "src/*.ts", "./.cloudflare/types"],
     "extends": "./tsconfig.base.json"
 }
