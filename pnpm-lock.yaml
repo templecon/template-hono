@@ -168,16 +168,16 @@ importers:
     dependencies:
       '@hono/standard-validator':
         specifier: ^0.4.1
-        version: 0.4.1(@standard-schema/spec@1.1.0)(hono@4.13.24)
+        version: 0.4.1(@standard-schema/spec@1.1.0)(hono@5.0.3)
       '@scalar/hono-api-reference':
         specifier: ^0.12.31
-        version: 0.12.31(hono@4.13.24)
+        version: 0.12.31(hono@5.0.3)
       hono:
-        specifier: ^4.13.24
-        version: 4.13.24
+        specifier: ^5.0.3
+        version: 5.0.3
       hono-openapi:
-        specifier: ^1.6.0
-        version: 1.6.0(hono@4.13.24)(zod@4.6.7)
+        specifier: ^1.6.1
+        version: 1.6.1(hono@5.0.3)(zod@4.6.7)
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -1437,14 +1437,14 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono-openapi@1.6.0:
-    resolution: {integrity: sha512-KeJlG8IcpLk0jDFFbHUBrTs4v4fom1dCYpD5O3gPwJ1Sga63e6NOtT5Gmm0oVfNOLtwwHXcHBpk91MksLm0qZw==}
+  hono-openapi@1.6.1:
+    resolution: {integrity: sha512-Wj8i0+zJL5AKiwi7nwKdREYxZbw5J1x5K3s8STJF8ss5DQxtUZzq6+Iw/2+u9Yewvzwr/mwpLpRvWpxdWWwZDA==}
     peerDependencies:
-      hono: ^4.11.2
+      hono: ^4.11.2 || ^5.0.0
 
-  hono@4.13.24:
-    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.3:
+    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+    engines: {node: '>=22.12.0'}
 
   js-tokens@10.0.3:
     resolution: {integrity: sha512-hnxC4JqFGFv1VxK/R5b7j+0IrrwQlaGkMk/QDe6Ft3J58/5EPrsIMuvjwoxGwtemG98IKH0XtgE1nBOxfImggA==}
@@ -2026,10 +2026,10 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/standard-validator@0.4.1(@standard-schema/spec@1.1.0)(hono@4.13.24)':
+  '@hono/standard-validator@0.4.1(@standard-schema/spec@1.1.0)(hono@5.0.3)':
     dependencies:
       '@standard-schema/spec': 1.1.0
-      hono: 4.13.24
+      hono: 5.0.3
 
   '@img/colour@1.1.0': {}
 
@@ -2373,10 +2373,10 @@ snapshots:
 
   '@scalar/helpers@0.21.2': {}
 
-  '@scalar/hono-api-reference@0.12.31(hono@4.13.24)':
+  '@scalar/hono-api-reference@0.12.31(hono@5.0.3)':
     dependencies:
       '@scalar/client-side-rendering': 0.4.30
-      hono: 4.13.24
+      hono: 5.0.3
 
   '@scalar/schemas@0.24.0':
     dependencies:
@@ -2629,14 +2629,14 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono-openapi@1.6.0(hono@4.13.24)(zod@4.6.7):
+  hono-openapi@1.6.1(hono@5.0.3)(zod@4.6.7):
     dependencies:
-      '@hono/standard-validator': 0.4.1(@standard-schema/spec@1.1.0)(hono@4.13.24)
+      '@hono/standard-validator': 0.4.1(@standard-schema/spec@1.1.0)(hono@5.0.3)
       '@standard-community/standard-json': 0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.6.7)
       '@standard-community/standard-openapi': 0.2.12(@standard-community/standard-json@0.4.1(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(zod@4.6.7))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod@4.6.7)
       '@standard-schema/spec': 1.1.0
       '@types/json-schema': 7.0.15
-      hono: 4.13.24
+      hono: 5.0.3
       openapi-types: 12.1.3
     transitivePeerDependencies:
       - '@valibot/to-json-schema'
@@ -2649,7 +2649,7 @@ snapshots:
       - zod-openapi
       - zod-to-json-schema
 
-  hono@4.13.24: {}
+  hono@5.0.3: {}
 
   js-tokens@10.0.3: {}
 

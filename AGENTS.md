@@ -44,8 +44,6 @@ Immediately after creating a project from this template, upgrade all dependencie
 pnpm up --latest
 ```
 
-`pnpm up --latest` skips the packages under `update.ignoreDeps` in `pnpm-workspace.yaml`; the comment next to each says why it is held and what unblocks it.
-
 Run the project's format, lint, test, and build checks after the upgrade and resolve every resulting error before continuing development.
 
 ## Coding Standards

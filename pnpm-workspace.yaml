@@ -9,9 +9,3 @@ minimumReleaseAgeExclude:
 trustPolicy: no-downgrade
 trustPolicyExclude:
   - "semver@6.3.1"
-# Held back on purpose; `pnpm up --latest` skips these.
-update:
-  ignoreDeps:
-    # hono 5: hono-openapi supports only hono 4 until
-    # https://github.com/rhinobase/hono-openapi/pull/335 is released.
-    - hono
