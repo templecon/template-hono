@@ -45,17 +45,17 @@
     "devDependencies": {
         "@cloudflare/vite-plugin": "^2.1.1",
         "@cloudflare/vitest-plugin": "^1.12.1",
-        "@concertypin/config": "^0.5.0",
+        "@concertypin/config": "^0.5.1",
         "@types/node": "^26.6.12",
         "@vitest/coverage-v8": "^5.1.2",
         "cf": "^1.1.0",
         "oxfmt": "^0.82.0",
-        "oxlint": "^1.87.0",
-        "oxlint-tsgolint": "^7.0.2003",
+        "oxlint": "^1.99.0",
+        "oxlint-tsgolint": "^7.1.2000",
         "simple-git-hooks": "^2.14.0",
         "typescript": "~7.1.2",
         "vite": "^8.4.2",
         "vitest": "^5.1.2"
     },
-    "packageManager": "pnpm@12.9.1"
+    "packageManager": "pnpm@12.30.1"
 }
