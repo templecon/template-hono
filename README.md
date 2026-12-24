@@ -26,10 +26,10 @@ pnpm install
 After copying this template into a new project:
 
 1. Update `package.json` with your project name, repository URL, author, and license.
-2. Review `wrangler.jsonc` and set the Worker name and bindings for the new app.
+2. Review `cloudflare.config.ts` and set the Worker name and bindings for the new app.
 3. Rename the app-specific intro in `README.md`.
 4. Check `AGENTS.md` for the local workflow notes before editing.
-5. Run `pnpm install`, `pnpm cf-typegen`, `pnpm lint:check`, and `pnpm test`.
+5. Run `pnpm install`, `pnpm lint:check`, and `pnpm test`.
 
 ## Development
 
