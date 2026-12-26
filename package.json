@@ -25,6 +25,7 @@
         "format": "oxfmt --write .",
         "format:check": "oxfmt --check .",
         "lint": "pnpm run lint:oxlint --fix",
+        "lint:canary": "node scripts/lint-canary.ts",
         "lint:check": "pnpm run lint:oxlint",
         "lint:oxlint": "oxlint -c oxlint.config.ts .",
         "postinstall": "pnpm run cf-typegen && simple-git-hooks",
