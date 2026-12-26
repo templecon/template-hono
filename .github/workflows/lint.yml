@@ -20,5 +20,11 @@ jobs:
       - name: Buildable test
         run: pnpm build
 
+      - name: Check formatting
+        run: pnpm format:check
+
       - name: Run lint
-        run: pnpm lint
+        run: pnpm lint:check
+
+      - name: Check that lint still catches problems
+        run: pnpm lint:canary
