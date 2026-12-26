@@ -9,5 +9,6 @@ permissions:
 
 jobs:
   auto-merge:
-    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    # Repositories created from this one should not hand templecon a write token.
+    if: github.repository_owner == 'templecon' && github.event.pull_request.user.login == 'dependabot[bot]'
     uses: templecon/.github/.github/workflows/dependabot-auto-merge.yml@main
